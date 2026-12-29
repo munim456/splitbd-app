@@ -6,7 +6,7 @@
   "start_url": "/splitbd-app/",
   "scope": "/splitbd-app/",
   "display": "standalone",
-  "background_color": "#211C16",
+  "background_color": "#3B4322",
   "theme_color": "#3B4322",
   "icons": [
     {
