@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>SplitBD</title>
     <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
     <style id="expo-reset">
@@ -23,7 +23,32 @@
         flex: 1;
       }
     </style>
-  <link rel="icon" href="/splitbd-app/favicon.png"><link rel="apple-touch-icon" href="/splitbd-app/icon.png"></head>
+  
+    <link rel="icon" href="/splitbd-app/favicon.png">
+    <link rel="apple-touch-icon" href="/splitbd-app/icon.png">
+    <link rel="manifest" href="/splitbd-app/manifest.json">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#4F5A2D" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#3B4322" media="(prefers-color-scheme: dark)">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="SplitBD">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <style>
+      /* Newer iPhones colour the browser bars from the page background, and show white when there is none. */
+      html, body { background-color: #DED0B6; }
+      @media (prefers-color-scheme: dark) { html, body { background-color: #211C16; } }
+      @media (display-mode: standalone) {
+        html, body { height: 100vh; }
+        /* The clock and battery are white there, so keep green behind them on the light screens too. */
+        body::before {
+          content: ''; position: fixed; top: 0; left: 0; right: 0; z-index: 9999; pointer-events: none;
+          height: env(safe-area-inset-top); background-color: #4F5A2D;
+        }
+        @media (prefers-color-scheme: dark) { body::before { content: none; } }
+      }
+    </style>
+  </head>
 
   <body>
     <!-- Use static rendering with Expo Router to support running without JavaScript. -->

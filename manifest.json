@@ -1,0 +1,18 @@
+{
+  "name": "SplitBD",
+  "short_name": "SplitBD",
+  "description": "Split bills with friends, flatmates, trips and messes, then settle up with bKash or Nagad.",
+  "id": "/splitbd-app/",
+  "start_url": "/splitbd-app/",
+  "scope": "/splitbd-app/",
+  "display": "standalone",
+  "background_color": "#211C16",
+  "theme_color": "#3B4322",
+  "icons": [
+    {
+      "src": "/splitbd-app/icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png"
+    }
+  ]
+}
