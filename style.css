@@ -1,0 +1,20 @@
+:root { --bg: #DED0B6; --card: #E8DCC7; --text: #2B2118; --sub: #5A4A3A; --moss: #4A5429; --hero: #4F5A2D; --on-hero: #F7F2E8; --border: #C9B794; --red: #83411F; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #1E1A14; --card: #2A241C; --text: #EFE6D6; --sub: #CDBFA8; --moss: #B9C48A; --hero: #3B4322; --on-hero: #F7F2E8; --border: #4A3F31; --red: #E3A07A; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 "Epilogue", "Hind Siliguri", system-ui, sans-serif; }
+header { background: var(--hero); color: var(--on-hero); padding: 40px 20px 36px; border-radius: 0 0 32px 32px; }
+header .wrap, main { max-width: 760px; margin: 0 auto; }
+header a { color: var(--on-hero); }
+h1, h2 { font-family: "Fraunces", "Noto Serif Bengali", Georgia, serif; line-height: 1.25; }
+h1 { margin: 6px 0 4px; font-size: 34px; }
+h2 { margin-top: 32px; font-size: 22px; color: var(--moss); }
+main { padding: 20px; }
+.card { background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 18px 20px; margin: 16px 0; }
+.sub { color: var(--sub); }
+a { color: var(--moss); }
+.lang { float: right; font-size: 15px; }
+ol li, ul li { margin: 6px 0; }
+.danger { color: var(--red); }
+footer { max-width: 760px; margin: 0 auto; padding: 20px 20px 48px; color: var(--sub); font-size: 14px; }
